@@ -20,7 +20,8 @@
         "backgroundColor": "#5E35B1"
       },
       "edgeToEdgeEnabled": true,
-      "permissions": []
+      "permissions": [],
+      "jsEngine": "jsc"
     },
     "web": {
       "bundler": "metro",
