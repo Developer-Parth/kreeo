@@ -1,0 +1,9 @@
+# Ignore files that should not be uploaded to EAS Build
+node_modules/
+.expo/
+.metro-cache/
+dist/
+*.log
+.DS_Store
+.env.local
+.env.*.local
